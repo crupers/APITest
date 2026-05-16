@@ -1,0 +1,13 @@
+﻿using Microsoft.EntityFrameworkCore;
+
+namespace productAPI.Models
+{
+    public class Product
+    {
+        public int Id { get; set; }           // первичный ключ
+        public string Name { get; set; } = string.Empty;
+        [Precision(18, 2)]
+        public decimal Price { get; set; }
+        public int Quantity { get; set; }
+    }
+}

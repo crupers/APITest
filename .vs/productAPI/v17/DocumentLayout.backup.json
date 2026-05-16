@@ -1,0 +1,188 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|c:\\users\\user\\desktop\\treningasp.net\\productapi\\productapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|solutionrelative:productapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|c:\\users\\user\\desktop\\treningasp.net\\productapi\\productapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|solutionrelative:productapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|c:\\users\\user\\desktop\\treningasp.net\\productapi\\productapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|solutionrelative:productapi\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|c:\\users\\user\\desktop\\treningasp.net\\productapi\\productapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|solutionrelative:productapi\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|c:\\users\\user\\desktop\\treningasp.net\\productapi\\productapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|solutionrelative:productapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|c:\\users\\user\\desktop\\treningasp.net\\productapi\\productapi\\wwwroot\\favicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}",
+      "RelativeMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|solutionrelative:productapi\\wwwroot\\favicon.ico||{177559E0-D141-11D0-92DF-00A0C9138C45}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|c:\\users\\user\\desktop\\treningasp.net\\productapi\\productapi\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|solutionrelative:productapi\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|c:\\users\\user\\desktop\\treningasp.net\\productapi\\productapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|solutionrelative:productapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|c:\\users\\user\\desktop\\treningasp.net\\productapi\\productapi\\productapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{09D3FC8F-9789-4940-9CDD-EDD8ED6BB2F5}|productAPI\\productAPI.csproj|solutionrelative:productapi\\productapi.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\Migrations\\20260516081055_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:productAPI\\Migrations\\20260516081055_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "favicon.ico - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\wwwroot\\favicon.ico",
+              "RelativeDocumentMoniker": "productAPI\\wwwroot\\favicon.ico",
+              "ToolTip": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\wwwroot\\favicon.ico - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "RelativeToolTip": "productAPI\\wwwroot\\favicon.ico - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001525|",
+              "WhenOpened": "2026-05-16T08:47:32.215Z",
+              "EditorCaption": " - Icon [32x32, 32-\u0440\u0430\u0437\u0440\u044F\u0434\u043D\u043E\u0435, BMP]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "productAPI\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "productAPI\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-05-16T08:47:27.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "productAPI",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\productAPI.csproj",
+              "RelativeDocumentMoniker": "productAPI\\productAPI.csproj",
+              "ToolTip": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\productAPI.csproj",
+              "RelativeToolTip": "productAPI\\productAPI.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-05-16T08:47:08.835Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "productAPI\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "productAPI\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAAA1wEoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T08:13:03.876Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "20260516081055_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\Migrations\\20260516081055_InitialCreate.cs",
+              "RelativeDocumentMoniker": "productAPI\\Migrations\\20260516081055_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\Migrations\\20260516081055_InitialCreate.cs",
+              "RelativeToolTip": "productAPI\\Migrations\\20260516081055_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T08:10:56.289Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\Program.cs",
+              "RelativeDocumentMoniker": "productAPI\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\Program.cs*",
+              "RelativeToolTip": "productAPI\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T08:06:53.192Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "productAPI\\appsettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\appsettings.json",
+              "RelativeToolTip": "productAPI\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-16T08:03:47.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "productAPI\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "productAPI\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T08:00:51.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "productAPI\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\Models\\Product.cs",
+              "RelativeToolTip": "productAPI\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-16T07:59:57.353Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "productAPI\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\User\\Desktop\\treningAsp.net\\productAPI\\productAPI\\Properties\\launchSettings.json",
+              "RelativeToolTip": "productAPI\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAkwCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-05-16T07:59:18.37Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
